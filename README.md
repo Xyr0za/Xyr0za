@@ -1,6 +1,6 @@
 <div align="center">
 
-# Xyr0za
+# Euan Baldwin
 
 ### Computer Science and Artificial Intelligence at the University of Sussex
 
